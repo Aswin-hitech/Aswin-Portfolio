@@ -254,14 +254,14 @@ export const PROJECTS = [
   },
   {
     id: "handcricket",
-    name: "Hand Cricket",
+    name: "Fold Cricket",
     subtitle: "Real-time Web Cricket",
     status: "Live",
     spotlight: true,
     summary:
       "A fully playable web version of hand cricket — real-time gameplay, an interactive match UI, responsive controls and sound effects that make every ball feel alive.",
     problem:
-      "Hand cricket lives in the gaps of a classroom or a bus ride — there was no polished, instantly playable digital version with real feedback.",
+      "Foldcricket lives in the gaps of a classroom or a bus ride — there was no polished, instantly playable digital version with real feedback.",
     solution:
       "A browser game with ball-by-ball hand input, a live scoring engine, audio cues and a responsive match interface that works across devices.",
     contribution:
